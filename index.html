@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄时钟</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">番茄时钟</h1>
+
+    <div class="timer-container">
+      <div class="timer-circle" id="timerCircle">
+        <span class="timer-display" id="timerDisplay">25</span>
+        <span class="timer-unit">分钟</span>
+      </div>
+    </div>
+
+    <div class="mode-tabs">
+      <button class="mode-tab active" data-mode="focus">专注</button>
+      <button class="mode-tab" data-mode="shortBreak">短休息</button>
+      <button class="mode-tab" data-mode="longBreak">长休息</button>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-start" id="startBtn">开始</button>
+      <button class="btn btn-pause" id="pauseBtn" style="display: none;">暂停</button>
+      <button class="btn btn-reset" id="resetBtn">重置</button>
+    </div>
+
+    <div class="sound-toggle">
+      <span>提示声音</span>
+      <div class="switch" id="soundSwitch"></div>
+    </div>
+
+    <div class="stats">
+      <span class="stats-label">今日完成</span>
+      <span class="stats-value" id="statsValue">0</span>
+      <span class="stats-unit">个番茄</span>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
